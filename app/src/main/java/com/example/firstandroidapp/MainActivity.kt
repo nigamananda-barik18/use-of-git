@@ -15,7 +15,7 @@ import com.example.firstandroidapp.ui.theme.FirstAndroidAppTheme
 
 class MainActivity : ComponentActivity() {
     override fun onCreate(savedInstanceState: Bundle?) {
-        super.onCreate(savedInstanceState)
+
         enableEdgeToEdge()
 
 
